@@ -15,17 +15,16 @@
    PICTURE: the ticket itself — avatar, name, and the link buttons as its tear-off stubs.
    COLOUR and TYPE: moss-green #374e28 ground, paper-white ticket, sunflower accent; Nerko One title, Noto Sans TC body.
    LAYOUT: one centred column, max 460px, ticket fills the phone screen. */
-:root{color-scheme:light dark;--bg:light-dark(#374e28,#1f2c16);--paper:light-dark(#ffffff,#2a3a1f);--ink:light-dark(#121a3d,#f3f5ff);--mute:light-dark(#5a6387,#b6bde3);--acc:#ffd23f;--line:light-dark(#dde3d6,#465c37)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#374e28;--paper:#ffffff;--ink:#121a3d;--mute:#5a6387;--acc:#ffd23f;--line:#dde3d6}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip;display:flex;justify-content:center;padding:clamp(20px,6vw,56px) 16px}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip;display:flex;justify-content:center;padding:24px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-.tk{width:100%;max-width:460px;display:flex;flex-direction:column;min-height:calc(100vh - 2*clamp(20px,6vw,56px));min-height:calc(100dvh - 2*clamp(20px,6vw,56px));background:var(--paper);border-radius:36px;box-shadow:0 24px 60px rgba(5,10,40,.35);overflow:hidden;animation:in .5s ease-out both}
-@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.tk{width:100%;max-width:460px;display:flex;flex-direction:column;min-height:calc(100vh - 48px);min-height:calc(100dvh - 48px);background:var(--paper);border-radius:36px;box-shadow:0 24px 60px rgba(5,10,40,.35);overflow:hidden;animation:in .9s ease-out both}
+@keyframes in{from{opacity:0}to{opacity:1}}
 .hd{padding:60px 40px 60px;text-align:center;position:relative}
 .av{width:100px;height:100px;margin:0 auto 16px;border-radius:50%;background:#dfe1e2;overflow:hidden;box-shadow:0 0 0 6px var(--paper),0 0 0 8px var(--line)}
 .av img{width:100%;height:100%;object-fit:cover;display:block}
@@ -37,7 +36,7 @@ h1{margin:0;font-family:"Nerko One","Noto Sans TC",cursive;font-size:clamp(34px,
 .perf::before,.perf::after{content:"";position:absolute;top:-15px;width:28px;height:28px;border-radius:50%;background:var(--bg)}
 .perf::before{left:-55px}.perf::after{right:-55px}
 .ls{padding:28px 40px 12px;display:grid;gap:16px}
-.ln{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 16px;border-radius:24px;border:1.5px solid light-dark(#e2e4e0,#465c37);color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;background:var(--paper);transition:transform .15s,box-shadow .15s}
+.ln{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 16px;border-radius:24px;border:1.5px solid #e2e4e0;color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;background:var(--paper);transition:transform .15s,box-shadow .15s}
 .ln:hover,.ln:focus-visible{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--acc);outline:none}
 .ln:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .ic{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#fff}
@@ -64,10 +63,10 @@ h1{margin:0;font-family:"Nerko One","Noto Sans TC",cursive;font-size:clamp(34px,
     </a>
     <a class="ln" href="https://myship.7-11.com.tw/general/detail/GM2612040655729" data-name="myship" target="_blank" rel="noopener">
       <span class="ic" style="background:#008a5e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
-      <span class="tx">賣貨便商店<small>7-11 取貨付款・線上下單</small></span><span class="ar">→</span>
+      <span class="tx">賣貨便商店<small>明信片販售</small></span><span class="ar">→</span>
     </a>
   </nav>
-  <footer class="ft">感謝你掃描來到這裡 ✦
+  <footer class="ft">謝謝你願意多認識我🌟
     <div class="note">Made by H.Y</div>
   </footer>
 </main>
